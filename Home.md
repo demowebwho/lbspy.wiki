@@ -1,3 +1,3 @@
-Welcome to the [lbspy](https://lbspy.com) wiki!
+Welcome to the lbspy wiki!
 
 
